@@ -1,0 +1,3 @@
+Salesforce Scheduler Configuration
+Appointment Duration: 60 minutes
+Booking Window: 31 days
