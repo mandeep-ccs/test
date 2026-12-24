@@ -1,4 +1,4 @@
 Salesforce Scheduler Configuration
 Appointment Duration: 60 minutes
-Booking Window: 90 days //James
+Booking Window: 10 days //CRM-101 New business request
 
